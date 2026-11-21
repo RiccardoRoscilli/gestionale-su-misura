@@ -42,10 +42,10 @@ return [
     ],
 
     'gestionale-officina' => [
-        'title' => 'Gestionale per Officina, Carrozzeria e Gommista | Gestionale Su Misura',
-        'description' => 'Gestionale per officine, carrozzerie e gommisti: registro veicoli con QR code, storico condiviso e preventivi in PDF. Demo gratuita e sviluppo su misura.',
-        'h1' => 'Gestionale per Officina, Carrozzeria e Gommista',
-        'lead' => 'Veicoli, storico e preventivi in un unico posto: ogni mezzo ha il suo QR code e la sua scheda, consultabile in un attimo da tutta la rete.',
+        'title' => 'Gestionale per Officina, Gommisti e Carrozzeria | Gestionale Su Misura',
+        'description' => 'Gestionale per officine, gommisti e carrozzerie: storico lavori per targa, QR code sul veicolo e preventivi in PDF. Prova la demo gratuita, sviluppo su misura a prezzo fisso.',
+        'h1' => 'Gestionale per Officina, Gommisti e Carrozzeria',
+        'lead' => 'Veicoli, storico lavori e preventivi in un unico posto: ogni mezzo ha il suo QR code e la sua scheda, che officina, gommista e carrozzeria consultano in un attimo.',
         'icon' => 'fa-car',
         'color' => 'danger',
         'problems' => [
@@ -61,11 +61,44 @@ return [
             ['fa-store', 'Più attività', 'Officina auto e moto, carrozzeria, gommista e agenzia pratiche nello stesso gestionale.'],
             ['fa-user-shield', 'Ruoli e permessi', 'Amministratore, coordinatore e operatore vedono solo quello che serve.'],
         ],
+        'sections' => [
+            [
+                'icon' => 'fa-circle-notch',
+                'title' => 'Gestionale per gommisti',
+                'text' => [
+                    'Per un gommista conta sapere subito cosa è stato montato su ogni veicolo e quando. Cerchi la targa, o scansioni il QR code attaccato alla chiave, e hai davanti la scheda del mezzo con tutti gli interventi fatti: cambi gomme, equilibrature, convergenze, riparazioni.',
+                    'Il preventivo si prepara in pochi minuti con le voci di lavoro e gli pneumatici, si segue negli stati (bozza, inviato, accettato) e si manda al cliente in PDF.',
+                ],
+                'points' => [
+                    'Storico dei cambi gomme e dei lavori per ogni targa',
+                    'QR code da attaccare alla chiave o all\'etichetta',
+                    'Preventivi con voci di lavoro e pneumatici, in PDF',
+                    'Gommista auto e gommista moto nello stesso gestionale',
+                ],
+                'custom' => 'deposito gomme stagionale con posizione in magazzino ed etichette, promemoria al cliente per il cambio estivo/invernale, giacenze di pneumatici e cerchi.',
+            ],
+            [
+                'icon' => 'fa-spray-can',
+                'title' => 'Gestionale per carrozzerie',
+                'text' => [
+                    'In carrozzeria ogni riparazione passa da un preventivo: voci di lavoro, ricambi e manodopera. Con il gestionale lo componi, lo aggiorni quando il cliente o il perito chiede modifiche e lo invii in PDF, senza rifarlo ogni volta da zero.',
+                    'La storia del veicolo resta nella sua scheda: se lo stesso mezzo è passato dall\'officina della rete, la carrozzeria lo vede.',
+                ],
+                'points' => [
+                    'Preventivi con voci di lavoro e ricambi, con stati e PDF',
+                    'Scheda veicolo con lo storico di officina e carrozzeria',
+                    'Carrozzeria auto e carrozzeria moto',
+                ],
+                'custom' => 'foto del danno prima e dopo, pratiche assicurative e perizie, ordini di lavoro per il reparto.',
+            ],
+        ],
         'custom' => 'Possiamo aggiungere agenda appuntamenti, promemoria di tagliandi e revisioni, magazzino ricambi, ordini di lavoro e collegamento alla fatturazione elettronica.',
         'demo' => ['route' => 'demo.officina', 'label' => 'Prova la demo Officina'],
         'faqs' => [
             ['A cosa serve il QR code sul veicolo?', 'Lo attacchi al mezzo o alla chiave: scansionandolo con il telefono si apre subito la scheda del veicolo con tutto lo storico.'],
-            ['Funziona anche per una sola officina?', 'Sì. La gestione multi-attività è utile alle reti, ma il gestionale funziona anche per una singola officina.'],
+            ['Va bene anche per un gommista?', 'Sì: nella demo il gommista è una delle attività previste, con storico lavori per targa e preventivi in PDF. Il deposito gomme stagionale non è nella demo: lo aggiungiamo su misura, con le posizioni del tuo magazzino.'],
+            ['E per una carrozzeria?', 'Sì, la carrozzeria usa la stessa scheda veicolo e prepara i preventivi con voci di lavoro e ricambi. Foto dei danni e pratiche assicurative si aggiungono su misura.'],
+            ['Funziona anche per una sola officina?', 'Sì. La gestione multi-attività è utile alle reti, ma il gestionale funziona anche per una singola officina, gommista o carrozzeria.'],
             ['Posso provarlo?', 'Sì, la demo è gratuita, con targhe e preventivi inventati che puoi modificare liberamente.'],
             ['Quanto costa?', 'Lo sviluppo è a prezzo fisso, a partire da €2.900 con consegna in 2 settimane. L\'hosting nel cloud è un canone mensile separato.'],
         ],
@@ -101,10 +134,10 @@ return [
     ],
 
     'gestionale-bandi-contributi' => [
-        'title' => 'Gestionale per Bandi e Contributi Pubblici | Gestionale Su Misura',
-        'description' => 'Gestionale per bandi e contributi pubblici: bandi, beneficiari, risorse assegnate, piano finanziario e stanziamenti. Demo gratuita e sviluppo su misura.',
-        'h1' => 'Gestionale per Bandi e Contributi',
-        'lead' => 'Bandi, beneficiari, piano finanziario e stanziamenti in un unico software: sai sempre quanto è stato assegnato, speso e quanto resta.',
+        'title' => 'Software Gestione Bandi e Contributi Pubblici | Gestionale Su Misura',
+        'description' => 'Software per la gestione di bandi, contributi e agevolazioni: beneficiari, risorse assegnate, piano finanziario, stanziamenti e riepiloghi in PDF. Demo gratuita e sviluppo su misura.',
+        'h1' => 'Software per la Gestione di Bandi e Contributi',
+        'lead' => 'Un sistema di gestione bandi che tiene insieme bandi, beneficiari, piano finanziario e stanziamenti: sai sempre quanto è stato assegnato, quanto è stato speso e quanto resta.',
         'icon' => 'fa-file-contract',
         'color' => 'info',
         'problems' => [
@@ -120,10 +153,35 @@ return [
             ['fa-coins', 'Stanziamenti', 'Stato di ogni stanziamento: richiesto, concesso, in avanzamento, residuo.'],
             ['fa-user-shield', 'Ruoli e permessi', 'Super amministratore, amministratore e utente in sola lettura.'],
         ],
+        'sections' => [
+            [
+                'icon' => 'fa-users-cog',
+                'title' => 'Per chi gestisce bandi, contributi e agevolazioni',
+                'text' => [
+                    'È pensato per enti, consorzi, associazioni di categoria e studi di consulenza in finanza agevolata: chi gestisce uno o più bandi per conto di tanti beneficiari e deve rispondere in ogni momento alla domanda "quanto abbiamo assegnato, quanto è stato speso, quanto resta?".',
+                    'Al posto di fogli Excel che non tornano mai, ogni importo è collegato al suo bando, al suo beneficiario e alla sua voce di spesa.',
+                ],
+            ],
+            [
+                'icon' => 'fa-route',
+                'title' => 'Dal bando al riepilogo: come funziona',
+                'text' => 'Il percorso è lo stesso che segui oggi, ma con i dati in un unico posto:',
+                'points' => [
+                    'Crei il bando con codice, importo, date e stato (attivo, sospeso, chiuso)',
+                    'Registri i beneficiari con dati fiscali, PEC e codice SDI, senza doppioni',
+                    'Assegni le risorse a ogni beneficiario e le esporti in PDF',
+                    'Dividi il piano finanziario in misure e voci di spesa, con previsto e speso',
+                    'Segui ogni stanziamento: richiesto, concesso, in avanzamento, residuo',
+                ],
+                'custom' => 'scadenzario delle tranche e delle rendicontazioni, archivio dei documenti per beneficiario, importazione delle fatture elettroniche sulle voci di spesa.',
+            ],
+        ],
         'custom' => 'Possiamo aggiungere scadenzari, gestione documentale, collegamento alle fatture elettroniche e report per la rendicontazione nel formato richiesto dall\'ente.',
         'demo' => ['route' => 'demo.bandi', 'label' => 'Prova la demo Bandi'],
         'faqs' => [
             ['È adatto a enti e consorzi?', 'Sì, è pensato per chi gestisce bandi e contributi per conto di più beneficiari e deve tenere traccia di assegnato, speso e residuo.'],
+            ['Lo può usare uno studio di finanza agevolata?', 'Sì: ogni cliente diventa un beneficiario con le sue risorse e le sue voci di spesa, così hai sotto controllo tutte le agevolazioni che segui.'],
+            ['Posso importare i dati che ho già su Excel?', 'Sì, l\'importazione di bandi e beneficiari da Excel è inclusa nello sviluppo.'],
             ['Posso dare accesso in sola lettura?', 'Sì, il ruolo utente consulta i dati senza poterli modificare.'],
             ['Quanto costa?', 'Lo sviluppo è a prezzo fisso, a partire da €2.900 con consegna in 2 settimane. L\'hosting nel cloud è un canone mensile separato.'],
         ],

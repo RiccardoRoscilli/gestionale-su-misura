@@ -80,6 +80,34 @@
     </div>
 </section>
 
+@foreach($page['sections'] ?? [] as $section)
+<!-- Approfondimento: {{ $section['title'] }} -->
+<section class="py-5 {{ $loop->odd ? '' : 'bg-light' }}">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <h2 class="h3 fw-bold mb-3">
+                    @isset($section['icon'])<i class="fas {{ $section['icon'] }} text-{{ $page['color'] }} me-2"></i>@endisset{{ $section['title'] }}
+                </h2>
+                @foreach((array) $section['text'] as $paragraph)
+                    <p>{{ $paragraph }}</p>
+                @endforeach
+                @if(!empty($section['points']))
+                    <ul class="list-unstyled mb-0">
+                        @foreach($section['points'] as $point)
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>{{ $point }}</li>
+                        @endforeach
+                    </ul>
+                @endif
+                @if(!empty($section['custom']))
+                    <p class="text-muted small mt-3 mb-0"><i class="fas fa-magic me-1"></i>Su misura: {{ $section['custom'] }}</p>
+                @endif
+            </div>
+        </div>
+    </div>
+</section>
+@endforeach
+
 <!-- Su misura -->
 <section class="py-5">
     <div class="container">
