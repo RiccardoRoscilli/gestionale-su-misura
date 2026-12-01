@@ -146,6 +146,17 @@
                 </p>
             </div>
 
+            <!-- Percorso guidato -->
+            @php($guideSteps = [
+                    'Entra come amministratore e apri l\'elenco dei clienti: ogni cliente ha le sue sedi operative con indirizzo e referenti.',
+                    'Pianifica un nuovo intervento su una sede, scegli la data e assegnalo a un operatore.',
+                    'Esci e rientra come operatore: vedrai solo gli interventi assegnati a te, come succederebbe dal telefono in cantiere.',
+                    'Torna amministratore e apri l\'inventario: controlla le giacenze di prodotti e attrezzature.',
+                    'Chiudi con la dashboard, dove trovi il riepilogo degli interventi e i report operativi.',
+                ])
+            <x-demo-guide settore="gestionale-imprese-di-pulizie" :steps="$guideSteps"
+                intro="È la demo per imprese di pulizie, facility management e servizi agli edifici: chi coordina squadre di operatori su più clienti e più sedi e oggi lo fa con Excel, chat e telefonate." />
+
             <!-- Torna alla Home -->
             <div class="text-center mt-4">
                 <a href="{{ route('home') }}" class="btn btn-outline-secondary">

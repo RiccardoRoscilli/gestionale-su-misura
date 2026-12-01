@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Demo Menu Digitale QR Code per Ristoranti | Gestionale Su Misura')
+@section('title', 'Demo Menu Digitale con QR Code per Ristoranti')
 @section('description', 'Prova gratis il menu digitale con QR code per ristoranti e pizzerie: carichi il menu, stampi il QR per i tavoli e i clienti lo aprono dal telefono.')
 
 @section('content')

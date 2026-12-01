@@ -12,8 +12,8 @@
 return [
 
     'gestionale-imprese-di-pulizie' => [
-        'title' => 'Gestionale per Imprese di Pulizie su Misura | Gestionale Su Misura',
-        'description' => 'Gestionale per imprese di pulizie: clienti e sedi, pianificazione interventi, operatori e inventario materiali. Demo gratuita e sviluppo su misura a prezzo fisso.',
+        'title' => 'Gestionale per Imprese di Pulizie | Gestionale Su Misura',
+        'description' => 'Gestionale per imprese di pulizie: clienti e sedi, interventi, operatori e inventario materiali. Demo gratuita e sviluppo su misura a prezzo fisso.',
         'h1' => 'Gestionale per Imprese di Pulizie',
         'lead' => 'Clienti, sedi, interventi, operatori e materiali in un unico software nel cloud, al posto di fogli Excel, chat e agende di carta.',
         'icon' => 'fa-broom',
@@ -42,8 +42,8 @@ return [
     ],
 
     'gestionale-officina' => [
-        'title' => 'Gestionale per Officina, Gommisti e Carrozzeria | Gestionale Su Misura',
-        'description' => 'Gestionale per officine, gommisti e carrozzerie: storico lavori per targa, QR code sul veicolo e preventivi in PDF. Prova la demo gratuita, sviluppo su misura a prezzo fisso.',
+        'title' => 'Gestionale per Officina, Gommisti e Carrozzeria',
+        'description' => 'Gestionale per officine, gommisti e carrozzerie: storico lavori per targa, QR code sul veicolo e preventivi PDF. Demo gratuita e prezzo fisso.',
         'h1' => 'Gestionale per Officina, Gommisti e Carrozzeria',
         'lead' => 'Veicoli, storico lavori e preventivi in un unico posto: ogni mezzo ha il suo QR code e la sua scheda, che officina, gommista e carrozzeria consultano in un attimo.',
         'icon' => 'fa-car',
@@ -105,7 +105,7 @@ return [
     ],
 
     'menu-digitale-qr-code' => [
-        'title' => 'Menu Digitale con QR Code per Ristoranti e Pizzerie | Gestionale Su Misura',
+        'title' => 'Menu Digitale con QR Code per Ristoranti e Pizzerie',
         'description' => 'Menu digitale con QR code per ristoranti, pizzerie e bar: carichi il menu, stampi il QR per i tavoli e i clienti lo aprono dal telefono. Prova la demo.',
         'h1' => 'Menu Digitale con QR Code per Ristoranti',
         'lead' => 'Carichi il menu, stampi il QR code per i tavoli e i clienti lo leggono dal telefono. Cambi un piatto o un prezzo e il menu si aggiorna subito.',
@@ -134,8 +134,8 @@ return [
     ],
 
     'gestionale-bandi-contributi' => [
-        'title' => 'Software Gestione Bandi e Contributi Pubblici | Gestionale Su Misura',
-        'description' => 'Software per la gestione di bandi, contributi e agevolazioni: beneficiari, risorse assegnate, piano finanziario, stanziamenti e riepiloghi in PDF. Demo gratuita e sviluppo su misura.',
+        'title' => 'Software Gestione Bandi e Contributi Pubblici',
+        'description' => 'Software per gestire bandi, contributi e agevolazioni: beneficiari, risorse assegnate, piano finanziario e stanziamenti. Demo gratuita e su misura.',
         'h1' => 'Software per la Gestione di Bandi e Contributi',
         'lead' => 'Un sistema di gestione bandi che tiene insieme bandi, beneficiari, piano finanziario e stanziamenti: sai sempre quanto è stato assegnato, quanto è stato speso e quanto resta.',
         'icon' => 'fa-file-contract',
@@ -188,8 +188,8 @@ return [
     ],
 
     'gestionale-richieste-clienti' => [
-        'title' => 'Gestionale Richieste e Ticket Clienti con Ore e Fatturazione | Gestionale Su Misura',
-        'description' => 'Gestionale per richieste e ticket dei clienti: workflow, assegnazione al team, ore lavorate, chat interna e fatturazione. Demo gratuita e sviluppo su misura.',
+        'title' => 'Gestionale Ticket e Richieste Clienti con Ore Lavorate',
+        'description' => 'Gestionale per richieste e ticket dei clienti: workflow, team, ore lavorate, chat interna e fatturazione. Demo gratuita e sviluppo su misura.',
         'h1' => 'Gestionale per Richieste, Ticket e Ore Lavorate',
         'lead' => 'Ogni richiesta dei clienti diventa un ticket con stato, responsabile, ore lavorate e fattura: niente più email perse e ore non fatturate.',
         'icon' => 'fa-tasks',
@@ -217,7 +217,7 @@ return [
     ],
 
     'elimina-code-digitale' => [
-        'title' => 'Elimina Code Digitale Gratuito con QR Code | Gestionale Su Misura',
+        'title' => 'Elimina Code Digitale Gratuito con QR Code',
         'description' => 'Elimina code digitale gratuito con QR code per farmacie, uffici, studi medici e negozi: i clienti prendono il numero dal telefono e ricevono una notifica.',
         'h1' => 'Elimina Code Digitale Gratuito',
         'lead' => 'I clienti scansionano un QR code, prendono il numero dal telefono e ricevono una notifica quando tocca a loro. Niente rotoli di biglietti, niente sala d\'attesa affollata. Gratis.',

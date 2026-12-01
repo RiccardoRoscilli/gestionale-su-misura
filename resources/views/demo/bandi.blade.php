@@ -150,6 +150,17 @@
                 </p>
             </div>
 
+            <!-- Percorso guidato -->
+            @php($guideSteps = [
+                    'Entra come amministratore e apri l\'elenco dei bandi: guarda codice, importo, date e stato.',
+                    'Apri un beneficiario e controlla l\'anagrafica con dati fiscali, PEC e codice SDI.',
+                    'Assegna una risorsa a un beneficiario su un bando ed esporta il riepilogo in PDF.',
+                    'Apri il piano finanziario: le linee sono divise in misure e voci di spesa, con previsto e speso.',
+                    'Rientra come utente in sola lettura per vedere come un collega consulta i dati senza poterli modificare.',
+                ])
+            <x-demo-guide settore="gestionale-bandi-contributi" :steps="$guideSteps"
+                intro="È la demo per enti, consorzi, associazioni di categoria e studi di finanza agevolata: chi gestisce bandi e contributi per conto di più beneficiari e deve sapere sempre quanto è stato assegnato, speso e quanto resta." />
+
             <!-- Torna alla Home -->
             <div class="text-center mt-4">
                 <a href="{{ route('home') }}" class="btn btn-outline-secondary">

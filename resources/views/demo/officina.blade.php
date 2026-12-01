@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Demo Gestionale Officina e Carrozzeria | Gestionale Su Misura')
+@section('title', 'Demo Gestionale Officina, Gommisti e Carrozzeria')
 @section('description', 'Prova gratis il gestionale per officine, carrozzerie e gommisti: registro veicoli con QR code, storico condiviso e preventivi in PDF.')
 
 @section('content')
@@ -149,6 +149,17 @@
                     Puoi registrare veicoli, generare QR code e creare preventivi liberamente.
                 </p>
             </div>
+
+            <!-- Percorso guidato -->
+            @php($guideSteps = [
+                    'Entra come amministratore e cerca un veicolo per targa nel registro.',
+                    'Apri la scheda del mezzo e guarda lo storico dei lavori fatti dalle diverse attività della rete.',
+                    'Stampa o apri il QR code del veicolo: scansionandolo dal telefono si apre direttamente la scheda.',
+                    'Crea un preventivo con voci di lavoro e ricambi, portalo da bozza a inviato e scarica il PDF.',
+                    'Rientra come operatore per vedere cosa cambia con un ruolo che ha meno permessi.',
+                ])
+            <x-demo-guide settore="gestionale-officina" :steps="$guideSteps"
+                intro="È la demo per officine meccaniche, gommisti, carrozzerie e reti di attività dell'automotive: chi vuole avere lo storico di ogni veicolo in un unico posto e preparare preventivi in pochi minuti." />
 
             <!-- Torna alla Home -->
             <div class="text-center mt-4">

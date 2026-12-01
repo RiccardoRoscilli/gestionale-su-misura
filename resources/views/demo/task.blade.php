@@ -159,6 +159,17 @@
                 </p>
             </div>
 
+            <!-- Percorso guidato -->
+            @php($guideSteps = [
+                    'Entra e apri l\'elenco delle richieste: ognuna ha stato, cliente e persona assegnata.',
+                    'Crea una nuova richiesta e assegnala a un membro del team.',
+                    'Registra delle ore lavorate sulla richiesta e guarda il costo calcolato in automatico.',
+                    'Scrivi un messaggio nella chat della richiesta, come faresti con un collega o con il cliente.',
+                    'Porta la richiesta a "Completato" e controlla nella dashboard cosa risulta da fatturare.',
+                ])
+            <x-demo-guide settore="gestionale-richieste-clienti" :steps="$guideSteps"
+                intro="È la demo per software house, agenzie, studi tecnici e chiunque lavori su richieste dei clienti: chi deve sapere a che punto è ogni lavoro, quante ore ci ha messo il team e cosa resta da fatturare." />
+
             <!-- Torna alla Home -->
             <div class="text-center mt-4">
                 <a href="{{ route('home') }}" class="btn btn-outline-secondary">
