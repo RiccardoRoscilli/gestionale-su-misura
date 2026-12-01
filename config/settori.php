@@ -42,7 +42,7 @@ return [
     ],
 
     'gestionale-officina' => [
-        'title' => 'Gestionale per Officina, Gommisti e Carrozzeria',
+        'title' => 'Software Gestionale per Officina, Gommisti e Carrozzerie',
         'description' => 'Gestionale per officine, gommisti e carrozzerie: storico lavori per targa, QR code sul veicolo e preventivi PDF. Demo gratuita e prezzo fisso.',
         'h1' => 'Gestionale per Officina, Gommisti e Carrozzeria',
         'lead' => 'Veicoli, storico lavori e preventivi in un unico posto: ogni mezzo ha il suo QR code e la sua scheda, che officina, gommista e carrozzeria consultano in un attimo.',
