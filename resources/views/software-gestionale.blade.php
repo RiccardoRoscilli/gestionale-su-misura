@@ -154,7 +154,7 @@
 <section class="py-5 bg-light" id="esempi">
     <div class="container">
         <h2 class="h3 fw-bold text-center mb-2">Esempi di gestionali che abbiamo realizzato</h2>
-        <p class="text-center text-muted mb-5">Ognuno ha una demo che puoi provare gratis, con dati di esempio.</p>
+        <p class="text-center text-muted mb-5">Per quasi tutti c'è una demo che puoi provare gratis, con dati di esempio.</p>
         <div class="row">
             @foreach($settori as $slug => $settore)
                 <div class="col-md-6 col-lg-4 mb-4">

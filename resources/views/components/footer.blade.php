@@ -37,6 +37,7 @@
             <div class="col-lg-2 col-md-6 mb-4">
                 <p class="h6 fw-bold mb-3">Settori</p>
                 <ul class="list-unstyled">
+                    <li><a href="{{ route('settori.gestionale-negozio') }}" class="text-light-emphasis text-decoration-none">Negozi</a></li>
                     <li><a href="{{ route('settori.gestionale-imprese-di-pulizie') }}" class="text-light-emphasis text-decoration-none">Imprese di pulizie</a></li>
                     <li><a href="{{ route('settori.gestionale-officina') }}" class="text-light-emphasis text-decoration-none">Officine</a></li>
                     <li><a href="{{ route('settori.menu-digitale-qr-code') }}" class="text-light-emphasis text-decoration-none">Menu QR ristoranti</a></li>

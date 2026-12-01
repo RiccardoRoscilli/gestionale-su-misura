@@ -62,7 +62,7 @@
     <div class="container">
         <h2 class="h3 fw-bold text-center mb-2">Cosa fa</h2>
         <p class="text-center text-muted mb-5">
-            {{ $isFree ? 'Tutto quello che serve per gestire la coda dal telefono.' : 'Le funzioni che trovi già nella demo, pronte da adattare al tuo modo di lavorare.' }}
+            {{ $page['features_intro'] ?? ($isFree ? 'Tutto quello che serve per gestire la coda dal telefono.' : 'Le funzioni che trovi già nella demo, pronte da adattare al tuo modo di lavorare.') }}
         </p>
         <div class="row">
             @foreach($page['features'] as [$icon, $name, $text])

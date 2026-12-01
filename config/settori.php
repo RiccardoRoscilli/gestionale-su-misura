@@ -11,6 +11,69 @@
 
 return [
 
+    'gestionale-negozio' => [
+        'title' => 'Gestionale per Negozi con Cassa, POS e Magazzino',
+        'description' => 'Gestionale su misura per negozi: cassa fiscale, rendiresto, POS e Tap to Pay, magazzino, ordini e DDT, tutto con il lettore di codici a barre.',
+        'h1' => 'Il gestionale per il tuo negozio: cassa, POS, magazzino e fornitori',
+        'lead' => 'Un unico programma per vendere, incassare e riordinare: cassa fiscale, rendiresto automatico, POS e pagamenti dal telefono, magazzino e ordini ai fornitori, tutto con il lettore di codici a barre. L\'ultimo che abbiamo realizzato è stato consegnato in meno di 15 giorni.',
+        'icon' => 'fa-cash-register',
+        'color' => 'success',
+        'features_intro' => 'Le funzioni del gestionale che abbiamo realizzato per un negozio al dettaglio, da adattare al tuo.',
+        'problems' => [
+            'Cassa, POS e magazzino sono programmi separati: a fine giornata i conti si fanno a mano e non sempre tornano.',
+            'Le giacenze non sono aggiornate, gli ordini ai fornitori si fanno a occhio e la merce in arrivo si controlla su carta.',
+            'Presenze, orari e turni dei commessi stanno su un foglio o in una chat.',
+        ],
+        'features' => [
+            ['fa-cash-register', 'Cassa fiscale', 'Lo scontrino parte dal gestionale verso il registratore telematico, senza ribattere gli importi.'],
+            ['fa-coins', 'Cassa rendiresto', 'Collegata alla cassa automatica: il cliente inserisce i contanti e il resto esce da solo, senza errori.'],
+            ['fa-credit-card', 'POS e Tap to Pay', 'L\'importo va direttamente al POS fisico, oppure si incassa avvicinando la carta al telefono.'],
+            ['fa-barcode', 'Tutto col lettore', 'Vendita, carico, inventario e controllo della merce in arrivo si fanno leggendo il codice a barre.'],
+            ['fa-boxes', 'Magazzino', 'Giacenze aggiornate a ogni vendita e a ogni arrivo di merce.'],
+            ['fa-truck', 'Ordini e DDT', 'Ordini ai fornitori dal gestionale; all\'arrivo spunti il DDT leggendo i codici e vedi subito cosa manca.'],
+            ['fa-user-clock', 'Rilevazione presenze', 'Entrate e uscite dei dipendenti registrate nello stesso gestionale.'],
+            ['fa-user-shield', 'Ruoli e permessi', 'Il titolare vede tutto, i commessi solo quello che serve per lavorare.'],
+        ],
+        'sections' => [
+            [
+                'icon' => 'fa-store',
+                'title' => 'Un caso reale: gestionale completo in meno di 15 giorni',
+                'text' => [
+                    'Un negozio al dettaglio ci ha chiesto di mettere insieme quello che prima stava in posti diversi: registratore di cassa, POS, contanti, magazzino e ordini ai fornitori. In meno di 15 giorni il gestionale era al lavoro in negozio.',
+                    'Oggi il commesso legge il codice a barre, il gestionale prepara lo scontrino e manda l\'importo al metodo di pagamento scelto: contanti nella cassa rendiresto, carta sul POS o Tap to Pay sul telefono. Ogni vendita scarica il magazzino; quando la merce arriva, il DDT si spunta leggendo i codici dei prodotti.',
+                ],
+                'points' => [
+                    'Una sola schermata per vendere e incassare, qualunque sia il metodo di pagamento',
+                    'Nessun importo ribattuto a mano tra cassa, POS e rendiresto',
+                    'Giacenze che si aggiornano a ogni vendita e a ogni arrivo',
+                    'Ordini ai fornitori e controllo dei DDT con il lettore, senza fogli',
+                    'Presenze dei dipendenti nello stesso programma',
+                ],
+            ],
+            [
+                'icon' => 'fa-sync-alt',
+                'title' => 'Dall\'ordine al fornitore allo scaffale',
+                'text' => 'Il ciclo della merce resta tutto nel gestionale, senza passaggi su carta:',
+                'points' => [
+                    'Prepari l\'ordine al fornitore partendo dalle giacenze',
+                    'Quando arriva la merce apri il DDT e leggi i codici a barre dei prodotti',
+                    'Il gestionale segnala subito cosa manca rispetto al documento',
+                    'Confermato l\'arrivo, le giacenze si aggiornano da sole',
+                ],
+            ],
+        ],
+        'custom' => 'Ogni negozio è diverso: possiamo collegare il tuo e-commerce, gestire più punti vendita, carte fedeltà, resi, fatture elettroniche e il collegamento al software del commercialista.',
+        'faqs' => [
+            ['Funziona con il mio registratore di cassa?', 'Il gestionale si collega ai registratori telematici che accettano comandi da computer, come la maggior parte dei modelli recenti. Prima di iniziare verifichiamo insieme il modello che hai in negozio.'],
+            ['Posso usare il POS che ho già?', 'Dipende dal modello e dal fornitore del servizio di pagamento: lo verifichiamo prima di iniziare. In alternativa puoi incassare con Tap to Pay direttamente sul telefono.'],
+            ['Che cos\'è la cassa rendiresto?', 'È una cassa automatica per i contanti: il cliente inserisce banconote e monete e il resto esce da solo. Il gestionale le comunica l\'importo da incassare, così non si sbaglia il resto.'],
+            ['Serve un lettore di codici a barre particolare?', 'No, funzionano i comuni lettori USB o Bluetooth. Lo stesso lettore si usa in cassa, per il carico della merce e per il controllo dei DDT.'],
+            ['Quanto tempo serve?', 'Il prototipo arriva entro 48 ore, gratis. Il negozio del nostro esempio usava il gestionale completo in meno di 15 giorni; i tempi dipendono da quante funzioni e collegamenti servono.'],
+            ['Quanto costa?', 'Lo sviluppo è a prezzo fisso: da €2.900 per un gestionale con fino a 3 moduli, €5.900 fino a 8 moduli con integrazioni come cassa e POS. Il software diventa tuo dopo il pagamento, senza licenze per postazione.'],
+        ],
+    ],
+
+
     'gestionale-imprese-di-pulizie' => [
         'title' => 'Gestionale per Imprese di Pulizie | Gestionale Su Misura',
         'description' => 'Gestionale per imprese di pulizie: clienti e sedi, interventi, operatori e inventario materiali. Demo gratuita e sviluppo su misura a prezzo fisso.',

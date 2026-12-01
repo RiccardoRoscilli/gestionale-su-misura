@@ -320,6 +320,7 @@
         <div class="text-center mt-2 mb-2">
             <p class="text-muted mb-2">Approfondisci per settore:</p>
             <div class="d-flex flex-wrap justify-content-center gap-2">
+                <a class="btn btn-sm btn-outline-secondary" href="{{ route('settori.gestionale-negozio') }}">Negozi</a>
                 <a class="btn btn-sm btn-outline-secondary" href="{{ route('settori.gestionale-imprese-di-pulizie') }}">Imprese di pulizie</a>
                 <a class="btn btn-sm btn-outline-secondary" href="{{ route('settori.gestionale-officina') }}">Officine e carrozzerie</a>
                 <a class="btn btn-sm btn-outline-secondary" href="{{ route('settori.menu-digitale-qr-code') }}">Ristoranti</a>
