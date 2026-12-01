@@ -68,6 +68,14 @@ foreach ($settori as $slug => $page) {
 // Landing per la ricerca "software gestionale"
 Route::view('/software-gestionale', 'software-gestionale')->name('software-gestionale');
 
+// Blog: un file Markdown per articolo in resources/articoli
+Route::get('/blog', fn () => view('blog.index', ['articoli' => \App\Support\Articoli::tutti()]))->name('blog.index');
+Route::get('/blog/{slug}', function (string $slug) {
+    $articolo = \App\Support\Articoli::trova($slug);
+    abort_unless($articolo, 404);
+    return view('blog.show', ['articolo' => $articolo]);
+})->where('slug', '[a-z0-9-]+')->name('blog.show');
+
 // Sitemap per i motori di ricerca
 Route::get('/sitemap.xml', function () use ($settori) {
     $base = rtrim(config('app.url'), '/');
@@ -80,6 +88,8 @@ Route::get('/sitemap.xml', function () use ($settori) {
         ['/demo/bandi', '0.8', 'monthly'],
         ['/demo/officina', '0.8', 'monthly'],
         ...array_map(fn ($slug) => ['/' . $slug, '0.9', 'monthly'], array_keys($settori)),
+        ['/blog', '0.7', 'weekly'],
+        ...array_map(fn ($a) => ['/blog/' . $a['slug'], '0.7', 'monthly'], \App\Support\Articoli::tutti()),
         ['/privacy', '0.2', 'yearly'],
         ['/cookies', '0.2', 'yearly'],
         ['/terms', '0.2', 'yearly'],

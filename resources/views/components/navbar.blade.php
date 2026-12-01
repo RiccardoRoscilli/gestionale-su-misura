@@ -27,6 +27,9 @@
                 <li class="nav-item">
                     <a class="nav-link" href="{{ route('home') }}#demo">Demo</a>
                 </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ route('blog.index') }}">Blog</a>
+                </li>
                 <li class="nav-item ms-2">
                     <a class="btn btn-primary btn-sm" href="{{ route('home') }}#preventivo">
                         <i class="fas fa-rocket me-1"></i>
