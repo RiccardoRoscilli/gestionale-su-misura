@@ -25,6 +25,7 @@
             <div class="col-lg-2 col-md-6 mb-4">
                 <p class="h6 fw-bold mb-3">Servizi</p>
                 <ul class="list-unstyled">
+                    <li><a href="{{ route('software-gestionale') }}" class="text-light-emphasis text-decoration-none">Software gestionale</a></li>
                     <li><a href="{{ route('home') }}#prezzi" class="text-light-emphasis text-decoration-none">Prezzi</a></li>
                     <li><a href="{{ route('home') }}#demo" class="text-light-emphasis text-decoration-none">Demo</a></li>
                     <li><a href="{{ route('home') }}#preventivo" class="text-light-emphasis text-decoration-none">Richiedi Demo</a></li>

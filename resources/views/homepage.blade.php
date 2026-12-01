@@ -633,6 +633,10 @@
                 </div>
             </div>
         </div>
+        <p class="text-center text-muted mt-4 mb-0">
+            Stai valutando un software gestionale e non sai se scegliere un pacchetto o uno su misura?
+            <a href="{{ route('software-gestionale') }}">Leggi il confronto completo</a>.
+        </p>
     </div>
 </section>
 

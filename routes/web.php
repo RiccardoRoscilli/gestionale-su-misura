@@ -65,11 +65,15 @@ foreach ($settori as $slug => $page) {
         ->name('settori.' . $slug);
 }
 
+// Landing per la ricerca "software gestionale"
+Route::view('/software-gestionale', 'software-gestionale')->name('software-gestionale');
+
 // Sitemap per i motori di ricerca
 Route::get('/sitemap.xml', function () use ($settori) {
     $base = rtrim(config('app.url'), '/');
     $pages = [
         ['/', '1.0', 'weekly'],
+        ['/software-gestionale', '0.9', 'monthly'],
         ['/demo/pulizie', '0.8', 'monthly'],
         ['/demo/task', '0.8', 'monthly'],
         ['/demo/menu', '0.8', 'monthly'],
