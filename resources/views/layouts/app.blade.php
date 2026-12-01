@@ -13,7 +13,15 @@
     <meta name="author" content="Gestionale Su Misura">
     @php($canonical = rtrim(config('app.url'), '/') . (request()->path() === '/' ? '/' : '/' . request()->path()))
     <link rel="canonical" href="{{ $canonical }}">
-    
+    @hasSection('robots')
+        <meta name="robots" content="@yield('robots')">
+    @endif
+
+    <!-- Favicon -->
+    <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="any">
+    <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
+
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="@yield('og_title', 'Gestionale Su Misura: il tuo gestionale in 2–8 settimane')">
     <meta property="og:description" content="@yield('og_description', 'Software gestionale su misura per PMI: prezzo fisso, prototipo in 48 ore, nel cloud con backup e sicurezza gestiti.')">
