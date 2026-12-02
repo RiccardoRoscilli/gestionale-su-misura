@@ -49,7 +49,7 @@ return [
                     'Ci sono solo le funzioni che usi, senza menu inutili da imparare',
                     'Scegli tu marca e modello del registratore telematico, e la banca o il circuito per i pagamenti con carta',
                     'Quando cambia il tuo modo di lavorare, cambia anche il gestionale',
-                    'Il software è tuo, senza licenze per postazione',
+                    'Nessuna licenza per postazione, e i dati del negozio restano tuoi',
                 ],
             ],
             [
@@ -90,7 +90,7 @@ return [
             ['Serve un lettore di codici a barre particolare?', 'No, funzionano i comuni lettori USB o Bluetooth. Lo stesso lettore si usa in cassa, per il controllo dei DDT e per timbrare le presenze con il badge QR.'],
             ['Quanto tempo serve?', 'Il prototipo arriva entro 48 ore, gratis. Il negozio del nostro esempio usava il gestionale completo in meno di 15 giorni; i tempi dipendono da quante funzioni e collegamenti servono.'],
             ['Perché non un software di cassa già pronto?', 'Se ti basta battere lo scontrino, un programma pronto a canone va benissimo. Il su misura conviene quando sai già come vuoi lavorare e i pacchetti non ci arrivano: collegamenti a hardware particolari, riordino sulle tue regole, controlli sulla merce, presenze, procedure tue. Invece di adattare il negozio al programma, adattiamo il programma al negozio.'],
-            ['Quanto costa?', 'Dipende da cosa ti serve, e lo sai prima di iniziare: lo sviluppo è a prezzo fisso, scritto nel contratto con la data di consegna. Si parte da €2.900 per un gestionale semplice; un progetto completo come quello del nostro esempio, con cassa, POS, magazzino, fornitori e presenze, rientra nel pacchetto ERP, da €9.900. Il software diventa tuo dopo il pagamento, senza licenze per postazione.'],
+            ['Quanto costa?', 'Dipende da cosa ti serve, e lo sai prima di iniziare: lo sviluppo è a prezzo fisso, scritto nel contratto con la data di consegna. Si parte da €2.900 per un gestionale semplice; un progetto completo come quello del nostro esempio, con cassa, POS, magazzino, fornitori e presenze, rientra nel pacchetto ERP, da €9.900. Dopo lo sviluppo paghi solo il canone di hosting, senza licenze per postazione.'],
         ],
     ],
 

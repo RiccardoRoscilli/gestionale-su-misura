@@ -11,7 +11,7 @@
         ['Quanto tempo serve?', 'Il prototipo funzionante arriva entro 48 ore dalla prima chiacchierata, gratis. Il gestionale completo richiede da 2 a 8 settimane, con la data di consegna scritta nel contratto.'],
         ['Posso usarlo dal telefono?', 'Sì. Il gestionale funziona nel browser di computer, tablet e smartphone, senza installare nulla.'],
         ['Posso portare i dati che ho già su Excel?', 'Sì, l\'importazione dei dati da Excel è inclusa in tutti i pacchetti.'],
-        ['Il software resta mio?', 'Sì: il software sviluppato su misura diventa di tua proprietà una volta completato il pagamento, e non paghi licenze per utente. Il canone mensile copre solo l\'hosting nel cloud, con backup, sicurezza e aggiornamenti gestiti da noi.'],
+        ['Di chi sono il software e i dati?', 'Il software resta nostro: paghi lo sviluppo una volta e poi il canone mensile di hosting, che copre cloud, backup, sicurezza e aggiornamenti. Non paghi licenze per utente o per postazione. I dati invece sono tuoi: se un giorno smetti, ti consegniamo una copia completa in Excel o CSV.'],
     ];
     $settori = config('settori', []);
 @endphp

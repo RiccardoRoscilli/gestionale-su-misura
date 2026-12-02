@@ -33,7 +33,7 @@ Molti sviluppatori lavorano a ore o a giornate. Il problema, per chi compra, è 
 
 Con un **prezzo fisso** il rischio passa a chi sviluppa: il prezzo è scritto nel contratto insieme alla data di consegna. Per una PMI è quasi sempre la formula più tranquilla, a patto che il perimetro del lavoro sia chiaro fin dall'inizio.
 
-## Licenze o software di proprietà?
+## Licenze per utente o sviluppo più hosting?
 
 È la differenza che pesa di più nel tempo.
 
@@ -41,7 +41,7 @@ Con un **prezzo fisso** il rischio passa a chi sviluppa: il prezzo è scritto ne
 |---|---|---|
 | Costo iniziale | Basso o nullo | Sviluppo a prezzo fisso |
 | Costo nel tempo | Canone per utente, ogni anno | Solo hosting e assistenza |
-| Proprietà | Resta del fornitore | Diventa tua dopo il pagamento |
+| I tuoi dati | Dipende dal fornitore | Sempre tuoi, esportabili in Excel |
 | Nuovi utenti | Ogni utente in più si paga | Nessun costo per utente |
 
 Con cinque o dieci utenti, un canone annuale per utente supera spesso in pochi anni il costo di uno sviluppo su misura.
@@ -53,7 +53,7 @@ Il preventivo di sviluppo non è l'unico numero da guardare. Chiedete sempre:
 - **hosting**: dove gira il gestionale, chi fa i backup, chi si occupa della sicurezza e degli aggiornamenti;
 - **assistenza**: cosa succede se qualcosa non funziona, e con quali tempi di risposta;
 - **modifiche future**: quanto costa aggiungere una funzione tra sei mesi;
-- **proprietà del codice**: il software è vostro o restate legati al fornitore?
+- **i dati**: se un giorno smettete, ricevete una copia completa dei vostri dati, in un formato che potete riusare?
 
 ## Un esempio concreto: i nostri prezzi
 
@@ -63,7 +63,7 @@ Per dare un'idea dei numeri, ecco come lavoriamo noi:
 - **Business**, €5.900: fino a 8 moduli con integrazioni, consegna in 4 settimane;
 - **ERP**, da €9.900: gestionale completo, consegna in 6–8 settimane.
 
-Il prezzo è fisso e scritto nel contratto, l'importazione dei dati da Excel è inclusa, e il software diventa tuo una volta completato il pagamento. L'hosting nel cloud, con backup e sicurezza gestiti, è un canone mensile separato. I dettagli sono nella sezione [prezzi](/#prezzi).
+Il prezzo è fisso e scritto nel contratto, l'importazione dei dati da Excel è inclusa, e non ci sono licenze per utente. Dopo lo sviluppo si paga solo il canone mensile di hosting nel cloud, con backup e sicurezza gestiti; i dati restano vostri e, se smettete, ve li consegniamo in Excel o CSV. I dettagli sono nella sezione [prezzi](/#prezzi).
 
 ## Come valutare un preventivo
 
@@ -72,7 +72,7 @@ Prima di firmare, verificate che il preventivo dica chiaramente:
 1. quali moduli e quali funzioni sono inclusi;
 2. il prezzo totale e la data di consegna;
 3. cosa è incluso nel canone mensile;
-4. a chi appartiene il software alla fine;
+4. cosa succede ai vostri dati se smettete;
 5. come si procede per le modifiche future.
 
 E soprattutto: chiedete di vedere qualcosa prima di decidere. Un prototipo con le vostre schermate vale più di qualsiasi descrizione.

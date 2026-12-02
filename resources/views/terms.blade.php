@@ -108,11 +108,19 @@
                         </table>
                     </div>
 
-                    <h2 class="h4 mb-3 mt-4">7. Proprietà Intellettuale</h2>
+                    <h2 class="h4 mb-3 mt-4">7. Proprietà Intellettuale e Dati</h2>
                     <p>
-                        Il software sviluppato su misura diventa di proprietà del cliente una volta 
-                        completato il pagamento. Ci riserviamo il diritto di utilizzare le competenze 
-                        e metodologie sviluppate per progetti futuri.
+                        Il software, il codice sorgente e tutti i diritti di proprietà intellettuale restano
+                        di PromoWeb Studio, anche dopo il pagamento dello sviluppo. Al cliente è concessa una
+                        licenza d'uso del gestionale realizzato per lui, non trasferibile, per tutta la durata
+                        del servizio di hosting, senza costi per utente o per postazione.
+                    </p>
+                    <p>
+                        I dati inseriti nel gestionale (clienti, documenti, vendite, magazzino e simili) restano
+                        di proprietà del cliente. Se il servizio di hosting termina, su richiesta inviata entro
+                        30 giorni consegniamo al cliente una copia completa dei suoi dati in formato Excel o CSV.
+                        Ci riserviamo il diritto di utilizzare le competenze e le metodologie sviluppate per
+                        progetti futuri.
                     </p>
 
                     <h2 class="h4 mb-3 mt-4">8. Garanzie e Limitazioni</h2>

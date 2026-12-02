@@ -66,7 +66,7 @@ Un caso interessante è quello delle reti di attività: un gommista, un'officina
 
 Un programma pronto per officine funziona se il tuo lavoro coincide con quello per cui è stato progettato. Se invece hai già provato un paio di software e sei tornato al quaderno o a Excel, probabilmente ti serve qualcosa che segua il tuo modo di lavorare.
 
-Un gestionale su misura parte proprio da lì: le tue schermate, le tue voci di lavoro, i tuoi listini. E il software resta tuo, senza licenze per utente.
+Un gestionale su misura parte proprio da lì: le tue schermate, le tue voci di lavoro, i tuoi listini. E senza licenze per utente: dopo lo sviluppo paghi solo l'hosting.
 
 ## Provalo prima di decidere
 
