@@ -58,12 +58,18 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Tracking (caricato solo dopo il consenso cookie)
+    | Tracking: Google parte sempre in modalità consenso v2 (senza cookie
+    | finché il visitatore non accetta), Meta e OpenAI solo dopo il consenso
     |--------------------------------------------------------------------------
     */
 
     'tracking' => [
         'ga_measurement_id' => env('GA_MEASUREMENT_ID'),
+        // Google Ads: ID tipo AW-123456789 e etichette delle azioni di conversione (facoltative:
+        // in alternativa si importano in Ads gli eventi di GA4 generate_lead e contact_click)
+        'google_ads_id' => env('GOOGLE_ADS_ID'),
+        'google_ads_lead_label' => env('GOOGLE_ADS_LEAD_LABEL'),
+        'google_ads_contact_label' => env('GOOGLE_ADS_CONTACT_LABEL'),
         'meta_pixel_id' => env('META_PIXEL_ID'),
         // Pixel di ChatGPT Ads (OpenAI): l'ID non è segreto, è visibile nel codice della pagina
         'openai_pixel_id' => env('OPENAI_ADS_PIXEL_ID', 'W8xUPjg2F8cKW2XcJZJATj'),

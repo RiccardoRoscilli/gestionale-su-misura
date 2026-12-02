@@ -70,6 +70,11 @@
                                         <li>Performance del sito</li>
                                     </ul>
                                     <span class="badge bg-info">Richiedono consenso</span>
+                                    <p class="small text-muted mt-2 mb-0">
+                                        Google Analytics e Google Ads usano la modalità di consenso di Google: finché non accetti,
+                                        non salvano cookie sul tuo dispositivo e ricevono solo segnali anonimi (per esempio che la
+                                        pagina è stata visitata o che è stato inviato un contatto), senza identificarti.
+                                    </p>
                                 </div>
                             </div>
                         </div>
@@ -91,6 +96,12 @@
                                     <td><strong>Google Analytics</strong></td>
                                     <td>Analisi del traffico</td>
                                     <td>26 mesi</td>
+                                    <td><a href="https://policies.google.com/privacy" target="_blank">Google Privacy</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Google Ads</strong></td>
+                                    <td>Misurazione delle campagne pubblicitarie su Google</td>
+                                    <td>90 giorni</td>
                                     <td><a href="https://policies.google.com/privacy" target="_blank">Google Privacy</a></td>
                                 </tr>
                                 <tr>

@@ -2,27 +2,54 @@
     $gaId = config('services.tracking.ga_measurement_id');
     $pixelId = config('services.tracking.meta_pixel_id');
     $openaiPixelId = config('services.tracking.openai_pixel_id');
+    $adsId = config('services.tracking.google_ads_id');
+    $adsLeadLabel = config('services.tracking.google_ads_lead_label');
+    $adsContactLabel = config('services.tracking.google_ads_contact_label');
 @endphp
 <script>
-    // I tracker vengono caricati solo dopo il consenso cookie (vedi cookie-consent).
-    window.trackingConfig = { gaId: @json($gaId), pixelId: @json($pixelId), openaiPixelId: @json($openaiPixelId), debug: @json(! app()->isProduction()) };
+    window.trackingConfig = {
+        gaId: @json($gaId), adsId: @json($adsId), adsLeadLabel: @json($adsLeadLabel), adsContactLabel: @json($adsContactLabel),
+        pixelId: @json($pixelId), openaiPixelId: @json($openaiPixelId), debug: @json(! app()->isProduction())
+    };
 
+    // Google (Analytics e Ads) in modalità di consenso v2: il tag parte sempre, ma finché il
+    // visitatore non accetta i cookie non ne scrive nessuno e manda a Google solo segnali anonimi,
+    // con cui Google stima le conversioni. Meta e OpenAI invece partono solo dopo il consenso.
+    (function () {
+        var cfg = window.trackingConfig;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        var granted = localStorage.getItem('cookieConsent') === 'accepted';
+        gtag('consent', 'default', {
+            ad_storage: granted ? 'granted' : 'denied',
+            ad_user_data: granted ? 'granted' : 'denied',
+            ad_personalization: granted ? 'granted' : 'denied',
+            analytics_storage: granted ? 'granted' : 'denied',
+            wait_for_update: 500
+        });
+        gtag('set', 'ads_data_redaction', true);
+        gtag('set', 'url_passthrough', true);
+
+        var tagId = cfg.gaId || cfg.adsId;
+        if (!tagId) return;
+        var g = document.createElement('script');
+        g.async = true;
+        g.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(tagId);
+        document.head.appendChild(g);
+        gtag('js', new Date());
+        if (cfg.gaId) gtag('config', cfg.gaId);
+        if (cfg.adsId) gtag('config', cfg.adsId);
+    })();
+
+    // Chiamata dal banner quando il visitatore accetta (e a ogni pagina se aveva già accettato)
     window.loadTracking = function () {
         if (window.trackingLoaded) return;
         window.trackingLoaded = true;
         var cfg = window.trackingConfig;
 
-        // Google Analytics 4
-        if (cfg.gaId) {
-            var ga = document.createElement('script');
-            ga.async = true;
-            ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(cfg.gaId);
-            document.head.appendChild(ga);
-            window.dataLayer = window.dataLayer || [];
-            window.gtag = function () { dataLayer.push(arguments); };
-            gtag('js', new Date());
-            gtag('config', cfg.gaId);
-        }
+        gtag('consent', 'update', {
+            ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'
+        });
 
         // Meta Pixel
         if (cfg.pixelId) {
@@ -44,8 +71,10 @@
 
     // Evento di conversione: richiesta demo inviata con successo
     window.trackLead = function () {
-        if (typeof window.gtag === 'function') {
-            gtag('event', 'generate_lead', { event_category: 'lead_generation', event_label: 'demo_request' });
+        var cfg = window.trackingConfig;
+        gtag('event', 'generate_lead', { event_category: 'lead_generation', event_label: 'demo_request' });
+        if (cfg.adsId && cfg.adsLeadLabel) {
+            gtag('event', 'conversion', { send_to: cfg.adsId + '/' + cfg.adsLeadLabel });
         }
         if (typeof window.fbq === 'function') {
             fbq('track', 'Lead');
@@ -54,6 +83,25 @@
             oaiq('measure', 'lead_created', { type: 'customer_action' });
         }
     };
+
+    // Clic su WhatsApp, telefono ed email: contatti che non passano dal modulo
+    document.addEventListener('click', function (e) {
+        var link = e.target.closest && e.target.closest('a[href]');
+        if (!link) return;
+        var href = link.getAttribute('href') || '';
+        var method = /^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(href) ? 'whatsapp'
+            : href.indexOf('tel:') === 0 ? 'phone'
+            : href.indexOf('mailto:') === 0 ? 'email' : null;
+        if (!method) return;
+        var cfg = window.trackingConfig;
+        gtag('event', 'contact_click', { method: method, page_path: location.pathname });
+        if (cfg.adsId && cfg.adsContactLabel && method !== 'email') {
+            gtag('event', 'conversion', { send_to: cfg.adsId + '/' + cfg.adsContactLabel });
+        }
+        if (typeof window.fbq === 'function') {
+            fbq('track', 'Contact', { method: method });
+        }
+    });
 
     // Click sulle demo
     document.addEventListener('DOMContentLoaded', function () {
