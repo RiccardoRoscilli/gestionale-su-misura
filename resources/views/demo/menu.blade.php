@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Menu Digitale con QR Code Gratis per Ristoranti')
-@section('description', 'Menu digitale con QR code gratis per sempre per ristoranti, pizzerie e bar: ti registri, carichi il menu, stampi il QR e i clienti lo aprono dal telefono.')
+@section('description', 'Menu digitale con QR code gratis per ristoranti, pizzerie e bar: piatti, prezzi e allergeni, modelli pronti, esauriti con un tocco e QR da stampare.')
 
 @section('content')
 <div class="container py-5">
@@ -14,7 +14,7 @@
                     Menu Digitale Gratis per il tuo Ristorante
                 </h1>
                 <p class="lead text-muted">
-                    Ti registri, carichi il menu e stampi il QR code per i tavoli. Gratis, per sempre.
+                    Scegli pizzeria, trattoria, paninoteca o bar e il menu si genera da solo con le pizze e i piatti più diffusi. Correggi i prezzi, stampi il QR code e lo aggiorni quando vuoi. Gratis, per sempre.
                 </p>
             </div>
 
@@ -49,27 +49,27 @@
                     <ul class="list-unstyled">
                         <li class="mb-2">
                             <i class="fas fa-check text-success me-2"></i>
-                            <strong>Carica Menu PDF:</strong> Upload del menu del ristorante in formato PDF
+                            <strong>Piatti e prezzi:</strong> categorie e piatti con prezzo, descrizione e i 14 allergeni di legge, oppure il menu in PDF che hai già
                         </li>
                         <li class="mb-2">
                             <i class="fas fa-check text-success me-2"></i>
-                            <strong>Genera QR Code:</strong> Creazione automatica di un QR code univoco per il tuo menu
+                            <strong>Menu generato da solo:</strong> scegli pizzeria, trattoria, paninoteca o bar e trovi già pizze, primi, panini, hamburger, fritti e bevande; resta in bozza finché non lo pubblichi
                         </li>
                         <li class="mb-2">
                             <i class="fas fa-check text-success me-2"></i>
-                            <strong>Visualizzazione Mobile:</strong> I clienti scansionano il QR e visualizzano il menu sul loro smartphone
+                            <strong>Esauriti e piatti spenti:</strong> un piatto finito resta barrato; quelli che non fai più li spegni senza cancellarli
                         </li>
                         <li class="mb-2">
                             <i class="fas fa-check text-success me-2"></i>
-                            <strong>Aggiornamenti Istantanei:</strong> Carica un nuovo PDF e il menu si aggiorna automaticamente
+                            <strong>Aggiornamenti istantanei:</strong> ogni modifica è subito online e il QR code resta sempre lo stesso
                         </li>
                         <li class="mb-2">
                             <i class="fas fa-check text-success me-2"></i>
-                            <strong>Stampa QR Code:</strong> Scarica e stampa il QR code per posizionarlo sui tavoli
+                            <strong>Pronto da stampare:</strong> fogli A4 con 4 o 12 QR code, a colori o in bianco e nero, e il menu in PDF
                         </li>
                         <li class="mb-2">
                             <i class="fas fa-check text-success me-2"></i>
-                            <strong>Nessuna App Richiesta:</strong> I clienti visualizzano il menu direttamente nel browser
+                            <strong>Nessuna app:</strong> i clienti inquadrano il QR e vedono il menu nel browser del telefono
                         </li>
                     </ul>
                 </div>
@@ -102,7 +102,7 @@
                                 <code class="ms-2">demo123</code>
                             </div>
                         </div>
-                        <small class="text-muted">Accesso al pannello di gestione: carica PDF, genera QR code, scarica QR per stampa</small>
+                        <small class="text-muted">Accesso al pannello: piatti e prezzi, esauriti, menu generato da solo, QR code e PDF da stampare</small>
                     </div>
 
                     <!-- Cliente -->
@@ -145,12 +145,11 @@
                     Vantaggi del Sistema
                 </h5>
                 <ul class="mb-0">
-                    <li><strong>Semplicità:</strong> Carica il PDF del tuo menu e sei online in pochi secondi</li>
-                    <li><strong>Igienico:</strong> Nessun menu cartaceo da toccare - tutto digitale</li>
-                    <li><strong>Aggiornabile:</strong> Cambia prezzi o piatti? Carica un nuovo PDF e il menu si aggiorna istantaneamente</li>
-                    <li><strong>Economico:</strong> Nessun costo di stampa, nessun menu da rifare</li>
-                    <li><strong>Ecologico:</strong> Zero carta, zero sprechi</li>
-                    <li><strong>Multilingua:</strong> Carica versioni del menu in diverse lingue</li>
+                    <li><strong>Veloce:</strong> il menu si genera da solo, o carichi il PDF che hai già, e in pochi minuti sei online</li>
+                    <li><strong>Sempre aggiornato:</strong> cambi un prezzo o segni un piatto esaurito anche dal telefono, durante il servizio</li>
+                    <li><strong>Allergeni in ordine:</strong> per ogni piatto scegli tra i 14 allergeni di legge, visibili ai clienti e nel PDF</li>
+                    <li><strong>Economico:</strong> nessuna ristampa del menu, il QR code sui tavoli resta lo stesso</li>
+                    <li><strong>Più lingue:</strong> puoi creare un menu per ogni lingua, ognuno con il suo QR code</li>
                 </ul>
             </div>
 

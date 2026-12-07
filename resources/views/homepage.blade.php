@@ -218,12 +218,12 @@
                             Menu Ristorante <span class="badge bg-success align-middle">Gratis</span>
                         </h5>
                         <p class="card-text">
-                            Menu digitale con QR code gratis per sempre: carica il PDF, genera il QR code, i clienti lo aprono dal telefono.
+                            Menu digitale con QR code gratis per sempre: piatti e prezzi sempre aggiornati, i clienti lo aprono dal telefono.
                         </p>
                         <ul class="list-unstyled small text-muted mb-3">
-                            <li><i class="fas fa-check text-success me-1"></i> Carica menu PDF</li>
-                            <li><i class="fas fa-check text-success me-1"></i> Genera QR code</li>
-                            <li><i class="fas fa-check text-success me-1"></i> Visualizzazione mobile</li>
+                            <li><i class="fas fa-check text-success me-1"></i> Piatti, prezzi e allergeni</li>
+                            <li><i class="fas fa-check text-success me-1"></i> Menu generato da solo: pizze e piatti più diffusi</li>
+                            <li><i class="fas fa-check text-success me-1"></i> Esauriti con un tocco, QR sempre uguale</li>
                         </ul>
                         <a href="{{ route('demo.menu') }}" 
                            class="btn btn-warning w-100"
