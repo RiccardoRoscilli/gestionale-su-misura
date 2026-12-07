@@ -190,6 +190,11 @@
                             o scopi diversi dalla pubblicazione di un menu.</li>
                         <li><strong>I tuoi dati:</strong> menu e dati caricati restano del ristorante, che può cancellare
                             il proprio account in qualsiasi momento dal profilo.</li>
+                        <li><strong>Lettura automatica del menu:</strong> se carichi il PDF o le foto del menu per farlo leggere,
+                            i file vengono inviati al servizio di intelligenza artificiale Gemini di Google, che estrae piatti e prezzi,
+                            e poi vengono cancellati dai nostri server. Secondo le condizioni del servizio gratuito di Google, i contenuti
+                            inviati possono essere usati da Google per migliorare i propri prodotti: carica solo il menu, senza dati personali.
+                            I piatti letti vanno sempre controllati prima di pubblicarli; gli allergeni li indica il ristorante.</li>
                         <li><strong>Account dimostrativo:</strong> l'account demo è condiviso e i suoi dati vengono azzerati periodicamente.
                             Gli account registrati non vengono mai azzerati.</li>
                         <li><strong>Menzione:</strong> i menu pubblicati riportano la dicitura "Powered by Gestionale Su Misura".</li>
