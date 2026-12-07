@@ -215,10 +215,10 @@
                     <div class="card-body">
                         <h5 class="card-title fw-bold">
                             <i class="fas fa-utensils me-2 text-warning"></i>
-                            Menu Ristorante
+                            Menu Ristorante <span class="badge bg-success align-middle">Gratis</span>
                         </h5>
                         <p class="card-text">
-                            Sistema per digitalizzare il menu: carica PDF, genera QR code, clienti visualizzano.
+                            Menu digitale con QR code gratis per sempre: carica il PDF, genera il QR code, i clienti lo aprono dal telefono.
                         </p>
                         <ul class="list-unstyled small text-muted mb-3">
                             <li><i class="fas fa-check text-success me-1"></i> Carica menu PDF</li>
@@ -229,7 +229,7 @@
                            class="btn btn-warning w-100"
                            data-demo-type="menu">
                             <i class="fas fa-info-circle me-2"></i>
-                            Scopri la Demo
+                            Crea il menu gratis
                         </a>
                     </div>
                 </div>

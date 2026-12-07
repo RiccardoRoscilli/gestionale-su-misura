@@ -190,9 +190,9 @@ return [
 
     'menu-digitale-qr-code' => [
         'title' => 'Menu Digitale con QR Code per Ristoranti e Pizzerie',
-        'description' => 'Menu digitale con QR code per ristoranti, pizzerie e bar: carichi il menu, stampi il QR per i tavoli e i clienti lo aprono dal telefono. Prova la demo.',
+        'description' => 'Menu digitale con QR code gratis per sempre per ristoranti, pizzerie e bar: carichi il menu, stampi il QR per i tavoli e i clienti lo aprono dal telefono.',
         'h1' => 'Menu Digitale con QR Code per Ristoranti',
-        'lead' => 'Carichi il menu, stampi il QR code per i tavoli e i clienti lo leggono dal telefono. Cambi un piatto o un prezzo e il menu si aggiorna subito.',
+        'lead' => 'Gratis per sempre: ti registri, carichi il menu, stampi il QR code per i tavoli e i clienti lo leggono dal telefono. Cambi un piatto o un prezzo e il menu si aggiorna subito.',
         'icon' => 'fa-utensils',
         'color' => 'warning',
         'problems' => [
@@ -209,8 +209,9 @@ return [
             ['fa-ban', 'Nessuna app', 'Il menu si apre nel browser: i clienti non devono installare nulla.'],
         ],
         'custom' => 'Su misura possiamo aggiungere ordini al tavolo, prenotazioni, menu in più lingue, allergeni per piatto e collegamento alla cassa.',
-        'demo' => ['route' => 'demo.menu', 'label' => 'Prova la demo Menu QR'],
+        'demo' => ['route' => 'demo.menu', 'label' => 'Crea il tuo menu gratis'],
         'faqs' => [
+            ['Quanto costa?', 'Niente: il menu digitale con QR code è gratis per sempre, senza abbonamento e senza carta di credito. Si pagano solo le funzioni su misura, se ti servono.'],
             ['I clienti devono scaricare un\'app?', 'No, il menu si apre direttamente nel browser del telefono dopo aver scansionato il QR code.'],
             ['Posso cambiare il menu quando voglio?', 'Sì, carichi la nuova versione e il QR code resta lo stesso: non devi ristampare nulla.'],
             ['Posso vedere un esempio?', 'Sì, nella pagina della demo trovi il link a un menu di esempio e le credenziali per provare il pannello.'],

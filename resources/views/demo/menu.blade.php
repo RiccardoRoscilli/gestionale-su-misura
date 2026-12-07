@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Demo Menu Digitale con QR Code per Ristoranti')
-@section('description', 'Prova gratis il menu digitale con QR code per ristoranti e pizzerie: carichi il menu, stampi il QR per i tavoli e i clienti lo aprono dal telefono.')
+@section('title', 'Menu Digitale con QR Code Gratis per Ristoranti')
+@section('description', 'Menu digitale con QR code gratis per sempre per ristoranti, pizzerie e bar: ti registri, carichi il menu, stampi il QR e i clienti lo aprono dal telefono.')
 
 @section('content')
 <div class="container py-5">
@@ -11,11 +11,32 @@
             <div class="text-center mb-5">
                 <h1 class="display-4 fw-bold mb-3">
                     <i class="fas fa-utensils text-warning me-3"></i>
-                    Demo Menu Ristorante
+                    Menu Digitale Gratis per il tuo Ristorante
                 </h1>
                 <p class="lead text-muted">
-                    Sistema semplice ed efficace per digitalizzare il menu del tuo ristorante
+                    Ti registri, carichi il menu e stampi il QR code per i tavoli. Gratis, per sempre.
                 </p>
+            </div>
+
+            <!-- Iscrizione gratuita -->
+            <div class="card border-warning shadow mb-4">
+                <div class="card-body p-4 text-center">
+                    <span class="badge bg-success fs-6 mb-3">Gratis per sempre</span>
+                    <h2 class="h3 fw-bold mb-3">Crea il menu del tuo locale, senza costi</h2>
+                    <p class="text-muted mb-4">
+                        Nessun abbonamento e nessuna carta di credito: ti serve solo un indirizzo email.
+                        Il QR code resta lo stesso anche quando aggiorni il menu.
+                    </p>
+                    <a href="https://menu-demo.gestionale-su-misura.com/register"
+                       target="_blank"
+                       class="btn btn-success btn-lg px-5 py-3">
+                        <i class="fas fa-user-plus me-2"></i>
+                        Registrati gratis
+                    </a>
+                    <p class="text-muted mt-3 mb-0 small">
+                        Vuoi prima vedere come funziona? Più sotto trovi la demo con i dati di prova.
+                    </p>
+                </div>
             </div>
 
             <!-- Descrizione -->
@@ -140,9 +161,9 @@
                     Nota
                 </h5>
                 <p class="mb-0">
-                    Questa è una demo funzionante. Puoi accedere come amministratore per caricare un PDF di prova, 
-                    generare il QR code e testare la visualizzazione del menu. Scansiona il QR code con il tuo smartphone 
-                    per vedere come i tuoi clienti visualizzeranno il menu. I dati vengono resettati periodicamente.
+                    L'account demo è condiviso e i suoi dati vengono azzerati periodicamente: usalo per fare prove.
+                    Per il menu del tuo locale <a href="https://menu-demo.gestionale-su-misura.com/register" target="_blank" class="alert-link">registrati gratis</a>:
+                    il tuo account e i tuoi menu restano tuoi e non vengono mai cancellati.
                 </p>
             </div>
 

@@ -40,6 +40,7 @@
                         <li><strong>Consulenza Tecnica:</strong> Analisi delle esigenze aziendali</li>
                         <li><strong>Demo:</strong> Presentazione di soluzioni esistenti</li>
                         <li><strong>Hosting e Manutenzione:</strong> Servizi di hosting e supporto tecnico</li>
+                        <li><strong>Menu QR:</strong> Menu digitale con QR code per ristoranti, gratuito per sempre (vedi il punto 13)</li>
                     </ul>
 
                     <h2 class="h4 mb-3 mt-4">4. Processo di Sviluppo</h2>
@@ -173,7 +174,28 @@
                         Per qualsiasi controversia sarà competente il Foro di Roma.
                     </p>
 
-                    <h2 class="h4 mb-3 mt-4">13. Contatti</h2>
+                    <h2 class="h4 mb-3 mt-4" id="menu-qr">13. Menu QR gratuito</h2>
+                    <p>
+                        Il servizio Menu QR, su <strong>menu-demo.gestionale-su-misura.com</strong>, permette a ristoranti,
+                        pizzerie e bar di pubblicare il proprio menu digitale e di stampare il relativo QR code.
+                    </p>
+                    <ul>
+                        <li><strong>Gratis per sempre:</strong> il servizio è gratuito, senza abbonamento e senza carta di credito.
+                            Le funzioni già incluse non diventeranno mai a pagamento.</li>
+                        <li><strong>Funzioni su misura:</strong> eventuali funzioni aggiuntive richieste dal ristorante
+                            (per esempio ordini al tavolo o collegamento alla cassa) sono preventivate a parte e solo su richiesta.</li>
+                        <li><strong>Contenuti:</strong> il ristorante è responsabile di quanto pubblica nel proprio menu
+                            (piatti, prezzi, allergeni, immagini) e garantisce di averne i diritti.</li>
+                        <li><strong>Uso corretto:</strong> possiamo sospendere o rimuovere account usati per spam, contenuti illeciti
+                            o scopi diversi dalla pubblicazione di un menu.</li>
+                        <li><strong>I tuoi dati:</strong> menu e dati caricati restano del ristorante, che può cancellare
+                            il proprio account in qualsiasi momento dal profilo.</li>
+                        <li><strong>Account dimostrativo:</strong> l'account demo è condiviso e i suoi dati vengono azzerati periodicamente.
+                            Gli account registrati non vengono mai azzerati.</li>
+                        <li><strong>Menzione:</strong> i menu pubblicati riportano la dicitura "Powered by Gestionale Su Misura".</li>
+                    </ul>
+
+                    <h2 class="h4 mb-3 mt-4">14. Contatti</h2>
                     <div class="alert alert-primary">
                         <h5><i class="fas fa-phone me-2"></i>Hai domande?</h5>
                         <p class="mb-2">Contattaci per qualsiasi chiarimento sui nostri Termini di Servizio:</p>
