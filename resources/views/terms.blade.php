@@ -182,9 +182,9 @@
                     <ul>
                         <li><strong>Gratis per sempre:</strong> il servizio è gratuito, senza abbonamento e senza carta di credito.
                             Le funzioni già incluse non diventeranno mai a pagamento.</li>
-                        <li><strong>Moduli per gli ordini:</strong> i moduli Asporto, Domicilio e Tavoli costano 9,99 € + IVA al mese ciascuno,
+                        <li><strong>Moduli:</strong> i moduli Asporto, Domicilio, Tavoli ed Eventi costano 9,99 € + IVA al mese ciascuno,
                             si attivano solo su richiesta del ristorante, si provano gratis per 30 giorni e non hanno vincoli di durata.
-                            Non applichiamo percentuali sugli ordini ricevuti.</li>
+                            Non applichiamo percentuali sugli ordini ricevuti né sulle prenotazioni e caparre degli eventi.</li>
                         <li><strong>Funzioni su misura:</strong> eventuali funzioni aggiuntive richieste dal ristorante
                             (per esempio il collegamento alla cassa) sono preventivate a parte e solo su richiesta.</li>
                         <li><strong>Contenuti:</strong> il ristorante è responsabile di quanto pubblica nel proprio menu
