@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Menu Digitale con QR Code Gratis per Ristoranti')
-@section('description', 'Menu digitale con QR code gratis per ristoranti, pizzerie e bar: piatti, prezzi e allergeni, modelli pronti, esauriti con un tocco e QR da stampare.')
+@section('title', 'Menu QR Gratis per Ristoranti: menu, ordini, eventi e pagamenti')
+@section('description', 'Menu QR gratis per sempre, offerto da Gestionale Su Misura: carichi il menu in PDF o in foto e l\'IA legge tutti i piatti. Ordini da asporto, a domicilio e dal tavolo, eventi, pagamenti online e notifiche sul telefono.')
 
 @section('content')
 <div class="container py-5">
@@ -11,10 +11,12 @@
             <div class="text-center mb-5">
                 <h1 class="display-4 fw-bold mb-3">
                     <i class="fas fa-utensils text-warning me-3"></i>
-                    Menu Digitale Gratis per il tuo Ristorante
+                    Menu QR: il servizio gratuito per il tuo ristorante
                 </h1>
                 <p class="lead text-muted">
-                    Scegli pizzeria, trattoria, paninoteca o bar e il menu si genera da solo con le pizze e i piatti più diffusi. Correggi i prezzi, stampi il QR code e lo aggiorni quando vuoi. Gratis, per sempre.
+                    Non è una demo: è un servizio vero, offerto gratis per sempre da Gestionale Su Misura.
+                    Carica il menu che hai già, in PDF o in foto (JPG): l'intelligenza artificiale legge tutti i piatti, con categorie, prezzi e descrizioni, e il listino è pronto.
+                    Da lì prendi ordini da asporto, a domicilio e dal tavolo, gestisci gli eventi come Natale, Capodanno e San Valentino, incassi online e, se il cliente installa l'app del tuo locale, gli mandi le notifiche sul telefono.
                 </p>
             </div>
 
@@ -24,7 +26,7 @@
                     <span class="badge bg-success fs-6 mb-3">Gratis per sempre</span>
                     <h2 class="h3 fw-bold mb-3">Crea il menu del tuo locale, senza costi</h2>
                     <p class="text-muted mb-4">
-                        Nessun abbonamento e nessuna carta di credito: ti serve solo un indirizzo email.
+                        Il menu QR è gratis per sempre: nessuna carta di credito, ti serve solo un indirizzo email.
                         Il QR code resta lo stesso anche quando aggiorni il menu.
                     </p>
                     <a href="https://menu-demo.gestionale-su-misura.com/register"
@@ -34,7 +36,7 @@
                         Registrati gratis
                     </a>
                     <p class="text-muted mt-3 mb-0 small">
-                        Vuoi prima vedere come funziona? Più sotto trovi la demo con i dati di prova.
+                        Vuoi prima vedere come funziona? Più sotto trovi un account di prova già compilato.
                     </p>
                 </div>
             </div>
@@ -44,12 +46,16 @@
                 <div class="card-body p-4">
                     <h3 class="h4 mb-3">
                         <i class="fas fa-info-circle text-warning me-2"></i>
-                        Cosa puoi fare nella demo
+                        Cosa puoi fare con Menu QR
                     </h3>
                     <ul class="list-unstyled">
                         <li class="mb-2">
                             <i class="fas fa-check text-success me-2"></i>
-                            <strong>Piatti e prezzi:</strong> categorie e piatti con prezzo, descrizione e i 14 allergeni di legge, oppure il menu in PDF che hai già
+                            <strong>Menu letto dall'IA:</strong> carichi il menu in PDF o in foto (JPG, PNG, anche più pagine) e l'intelligenza artificiale legge tutti i piatti con categorie, prezzi e descrizioni; tu controlli e pubblichi
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-check text-success me-2"></i>
+                            <strong>Piatti e prezzi:</strong> categorie e piatti con prezzo, descrizione e i 14 allergeni di legge
                         </li>
                         <li class="mb-2">
                             <i class="fas fa-check text-success me-2"></i>
@@ -69,9 +75,40 @@
                         </li>
                         <li class="mb-2">
                             <i class="fas fa-check text-success me-2"></i>
-                            <strong>Nessuna app:</strong> i clienti inquadrano il QR e vedono il menu nel browser del telefono
+                            <strong>Nessuna app da scaricare:</strong> i clienti inquadrano il QR e vedono il menu nel browser del telefono, anche in inglese, tedesco, francese e spagnolo
                         </li>
                     </ul>
+
+                    <h4 class="h5 mt-4 mb-3">Quando vuoi fare di più, attivi i moduli</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-shopping-bag text-warning me-2"></i>
+                            <strong>Asporto:</strong> il cliente sceglie i piatti dal menu, ordina e passa a ritirare; l'ordine ti arriva sul tablet
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-motorcycle text-warning me-2"></i>
+                            <strong>Domicilio:</strong> ordini con consegna a casa, zone e costi di consegna decisi da te
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-chair text-warning me-2"></i>
+                            <strong>Tavoli:</strong> i clienti si siedono e ordinano dal telefono, la comanda arriva in cucina; il conto si paga dal tavolo, tutto insieme, alla romana o ognuno il suo
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-glass-cheers text-warning me-2"></i>
+                            <strong>Eventi:</strong> menu di Natale, Capodanno, San Valentino e Pasqua, con prenotazione dei posti e caparra online
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-bell text-warning me-2"></i>
+                            <strong>App e notifiche:</strong> il cliente installa l'app del tuo locale, con il tuo logo, e tu gli mandi offerte e avvisi sul telefono
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-credit-card text-warning me-2"></i>
+                            <strong>Pagamenti online:</strong> ordini, conti e caparre si pagano con carta o con il wallet del telefono; i soldi arrivano direttamente sul tuo conto, senza percentuali nostre
+                        </li>
+                    </ul>
+                    <p class="text-muted small mb-0">
+                        Ogni modulo si prova gratis per 30 giorni, poi costa 9,99 € + IVA al mese, senza vincoli: lo spegni quando vuoi e il menu QR resta gratis.
+                    </p>
                 </div>
             </div>
 
@@ -80,11 +117,11 @@
                 <div class="card-header bg-warning text-dark">
                     <h3 class="h5 mb-0">
                         <i class="fas fa-key me-2"></i>
-                        Credenziali di Accesso
+                        Prova con l'account dimostrativo
                     </h3>
                 </div>
                 <div class="card-body p-4">
-                    <p class="mb-3">Puoi accedere alla demo con i seguenti account:</p>
+                    <p class="mb-3">Se vuoi provarlo prima di registrarti, c'è un locale di prova già compilato:</p>
                     
                     <!-- Admin -->
                     <div class="mb-4 p-3 bg-light rounded">
@@ -130,11 +167,11 @@
                    target="_blank" 
                    class="btn btn-warning btn-lg px-5 py-3">
                     <i class="fas fa-external-link-alt me-2"></i>
-                    Accedi alla Demo
+                    Entra nel locale di prova
                 </a>
                 <p class="text-muted mt-3 small">
                     <i class="fas fa-info-circle me-1"></i>
-                    La demo si aprirà in una nuova finestra
+                    Si aprirà in una nuova finestra
                 </p>
             </div>
 
@@ -142,14 +179,15 @@
             <div class="alert alert-warning mt-4">
                 <h5 class="alert-heading">
                     <i class="fas fa-star me-2"></i>
-                    Vantaggi del Sistema
+                    Perché conviene
                 </h5>
                 <ul class="mb-0">
-                    <li><strong>Veloce:</strong> il menu si genera da solo, o carichi il PDF che hai già, e in pochi minuti sei online</li>
+                    <li><strong>Veloce:</strong> carichi il menu in PDF o in foto e l'IA legge tutti i piatti, oppure il menu si genera da solo: in pochi minuti sei online</li>
                     <li><strong>Sempre aggiornato:</strong> cambi un prezzo o segni un piatto esaurito anche dal telefono, durante il servizio</li>
                     <li><strong>Allergeni in ordine:</strong> per ogni piatto scegli tra i 14 allergeni di legge, visibili ai clienti e nel PDF</li>
-                    <li><strong>Economico:</strong> nessuna ristampa del menu, il QR code sui tavoli resta lo stesso</li>
-                    <li><strong>Più lingue:</strong> puoi creare un menu per ogni lingua, ognuno con il suo QR code</li>
+                    <li><strong>Economico:</strong> il menu QR è gratis per sempre e nessuna ristampa: il QR code sui tavoli resta lo stesso</li>
+                    <li><strong>Senza commissioni:</strong> a differenza delle piattaforme di delivery, sugli ordini e sui pagamenti non prendiamo nessuna percentuale</li>
+                    <li><strong>Più lingue:</strong> il menu si traduce in inglese, tedesco, francese e spagnolo</li>
                 </ul>
             </div>
 
@@ -160,7 +198,7 @@
                     Nota
                 </h5>
                 <p class="mb-0">
-                    L'account demo è condiviso e i suoi dati vengono azzerati periodicamente: usalo per fare prove.
+                    L'account di prova è condiviso e i suoi dati vengono azzerati periodicamente: usalo solo per fare prove.
                     Per il menu del tuo locale <a href="https://menu-demo.gestionale-su-misura.com/register" target="_blank" class="alert-link">registrati gratis</a>:
                     il tuo account e i tuoi menu restano tuoi e non vengono mai cancellati.
                 </p>
