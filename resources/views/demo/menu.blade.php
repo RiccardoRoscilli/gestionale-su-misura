@@ -109,6 +109,11 @@
                     <p class="text-muted small mb-0">
                         Ogni modulo si prova gratis per 30 giorni, poi costa 9,99 € + IVA al mese, senza vincoli: lo spegni quando vuoi e il menu QR resta gratis.
                     </p>
+                    <p class="text-muted small mb-0 mt-2">
+                        La comanda si stampa dal browser con il tasto stampa, su qualsiasi stampante (anche termica da 80 mm).
+                        La <strong>stampa automatica</strong> delle comande, collegata direttamente alla tua stampante termica, è una personalizzazione:
+                        non è compresa nei moduli e la preventiviamo a parte, dopo aver verificato il modello di stampante che hai.
+                    </p>
                 </div>
             </div>
 

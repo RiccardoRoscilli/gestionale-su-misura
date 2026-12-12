@@ -186,7 +186,8 @@
                             si attivano solo su richiesta del ristorante, si provano gratis per 30 giorni e non hanno vincoli di durata.
                             Non applichiamo percentuali sugli ordini ricevuti né sulle prenotazioni e caparre degli eventi.</li>
                         <li><strong>Funzioni su misura:</strong> eventuali funzioni aggiuntive richieste dal ristorante
-                            (per esempio il collegamento alla cassa) sono preventivate a parte e solo su richiesta.</li>
+                            (per esempio il collegamento alla cassa o la stampa automatica delle comande su stampante termica) sono preventivate a parte e solo su richiesta.
+                            Per le stampanti termiche il preventivo si fa dopo aver verificato il modello in uso nel locale.</li>
                         <li><strong>Contenuti:</strong> il ristorante è responsabile di quanto pubblica nel proprio menu
                             (piatti, prezzi, allergeni, immagini) e garantisce di averne i diritti.</li>
                         <li><strong>Uso corretto:</strong> possiamo sospendere o rimuovere account usati per spam, contenuti illeciti
