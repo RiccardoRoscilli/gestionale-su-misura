@@ -126,6 +126,23 @@
                         </table>
                     </div>
 
+                    <h2 class="h4 mb-3 mt-4" id="menu-qr">Cookie di Menu QR (menu-demo.gestionale-su-misura.com)</h2>
+                    <p>Il servizio Menu QR usa solo cookie di prima parte: non carica codici di Google o di altri sul sito.</p>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr><th>Cookie</th><th>Scopo</th><th>Durata</th><th>Consenso</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><strong>Sessione e sicurezza</strong> (menu-qr-demo-session, XSRF-TOKEN)</td><td>Accesso al pannello e protezione dei moduli</td><td>Sessione / 2 ore</td><td>Non serve (tecnici)</td></tr>
+                                <tr><td><strong>mq_prov</strong></td><td>Ricorda da quale campagna o sito sei arrivato, per contare le iscrizioni di ogni campagna. Resta sul nostro server.</td><td>30 giorni</td><td>Non serve (statistica interna)</td></tr>
+                                <tr><td><strong>Codice del clic Google</strong> (gclid, conservato in mq_prov)</td><td>Se arrivi da un annuncio Google e ti iscrivi, comunichiamo a Google Ads il codice del clic e l'ora dell'iscrizione, per misurare il rendimento degli annunci. Non inviamo nome, email o altri dati.</td><td>30 giorni</td><td>Solo se accetti il banner</td></tr>
+                                <tr><td><strong>mq_consenso</strong></td><td>Ricorda la tua scelta sul banner</td><td>6 mesi</td><td>Non serve (tecnico)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>Puoi cambiare idea cancellando i cookie di menu-demo.gestionale-su-misura.com dal browser: alla prossima visita da un annuncio il banner comparirà di nuovo.</p>
+
                     <h2 class="h4 mb-3 mt-4">Gestione dei Cookie</h2>
                     <p>Puoi gestire le tue preferenze sui cookie in diversi modi:</p>
                     
