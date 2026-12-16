@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Menu QR Gratis per Ristoranti: menu, ordini, eventi e pagamenti')
-@section('description', 'Menu QR gratis per sempre, offerto da Gestionale Su Misura: carichi il menu in PDF o in foto e l\'IA legge tutti i piatti. Ordini da asporto, a domicilio e dal tavolo, eventi, pagamenti online e notifiche sul telefono.')
+@section('description', 'Menu QR gratis per sempre: carichi il menu in PDF o in foto e l\'IA legge tutti i piatti. Ordini al tavolo, asporto e domicilio, eventi e pagamenti online.')
 
 @section('content')
 <div class="container py-5">
