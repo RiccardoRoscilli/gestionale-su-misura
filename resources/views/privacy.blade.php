@@ -62,6 +62,7 @@
                     <ul>
                         <li><strong>Dati di contatto:</strong> fino a revoca del consenso o 2 anni dall'ultimo contatto</li>
                         <li><strong>Dati di navigazione:</strong> massimo 26 mesi</li>
+                        <li><strong>Menu caricati su Menu QR (PDF o foto):</strong> 30 giorni dal caricamento, per assistenza e per verificare la lettura automatica, poi vengono cancellati. I piatti letti restano nel tuo menu finché non li cancelli tu</li>
                         <li><strong>Cookie tecnici:</strong> durata della sessione</li>
                     </ul>
 
