@@ -5,6 +5,9 @@
 
 @section('content')
 @php($isFree = $page['free'] ?? false)
+@php($isMenu = ($page['gruppo'] ?? null) === 'menu')
+@php($slug = request()->path())
+@php($provaUrl = 'https://menu-demo.gestionale-su-misura.com/prova-gratis?utm_source=gestionale-su-misura&utm_medium=referral&utm_campaign=' . $slug)
 <!-- Intestazione -->
 <section class="py-5 bg-light border-bottom">
     <div class="container py-lg-4">
@@ -20,6 +23,11 @@
                 <h1 class="display-5 fw-bold mb-3">{{ $page['h1'] }}</h1>
                 <p class="lead text-muted mb-4">{{ $page['lead'] }}</p>
                 <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+                    @if($isMenu)
+                        <a href="{{ $provaUrl }}" class="btn btn-{{ $page['color'] }} btn-lg">
+                            <i class="fas fa-camera me-2"></i>Carica il tuo menu, è gratis
+                        </a>
+                    @endif
                     @if(isset($page['external']))
                         <a href="{{ $page['external']['url'] }}" target="_blank" rel="noopener" class="btn btn-{{ $page['color'] }} btn-lg">
                             <i class="fas fa-external-link-alt me-2"></i>{{ $page['external']['label'] }}
@@ -62,7 +70,7 @@
     <div class="container">
         <h2 class="h3 fw-bold text-center mb-2">Cosa fa</h2>
         <p class="text-center text-muted mb-5">
-            {{ $page['features_intro'] ?? ($isFree ? 'Tutto quello che serve per gestire la coda dal telefono.' : 'Le funzioni che trovi già nella demo, pronte da adattare al tuo modo di lavorare.') }}
+            {{ $page['features_intro'] ?? ($isMenu ? 'Tutto quello che serve al tuo locale, dal menu agli ordini.' : ($isFree ? 'Tutto quello che serve per gestire la coda dal telefono.' : 'Le funzioni che trovi già nella demo, pronte da adattare al tuo modo di lavorare.')) }}
         </p>
         <div class="row">
             @foreach($page['features'] as [$icon, $name, $text])
@@ -133,6 +141,26 @@
     </div>
 </section>
 
+@if($isMenu)
+<!-- Menu digitale per altri locali -->
+<section class="py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9 text-center">
+                <h2 class="h4 fw-bold mb-3">Menu digitale per ogni locale</h2>
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                    @foreach(require base_path('config/settori.php') as $altroSlug => $altra)
+                        @if(($altra['gruppo'] ?? null) === 'menu' && $altroSlug !== $slug)
+                            <a href="{{ url($altroSlug) }}" class="btn btn-outline-{{ $page['color'] }} btn-sm">{{ $altra['h1'] }}</a>
+                        @endif
+                    @endforeach
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+@endif
+
 <!-- Domande frequenti -->
 <section class="py-5 bg-light">
     <div class="container">
@@ -161,11 +189,20 @@
 <!-- Chiamata all'azione -->
 <section class="py-5 text-center">
     <div class="container">
+        @if($isMenu)
+        <h2 class="h3 fw-bold mb-3">Prova Menu QR con il tuo menu</h2>
+        <p class="text-muted mb-4">Carica la foto o il PDF del menu: in pochi minuti è online, gratis per sempre.</p>
+        <a href="{{ $provaUrl }}" class="btn btn-warning btn-lg mb-4">
+            <i class="fas fa-camera me-2"></i>Carica il tuo menu
+        </a>
+        <p class="small text-muted mb-0">Ti serve un gestionale per il resto della tua attività? <a href="{{ route('home') }}#preventivo">Raccontaci come lavori</a>.</p>
+        @else
         <h2 class="h3 fw-bold mb-3">{{ $isFree ? 'Ti serve un gestionale per il resto della tua attività?' : 'Vuoi un gestionale così, fatto sui tuoi processi?' }}</h2>
         <p class="text-muted mb-4">Raccontaci come lavori: entro 48 ore ricevi un prototipo gratuito.</p>
         <a href="{{ route('home') }}#preventivo" class="btn btn-primary btn-lg">
             <i class="fas fa-rocket me-2"></i>Richiedi il prototipo gratuito
         </a>
+        @endif
     </div>
 </section>
 
