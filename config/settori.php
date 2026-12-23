@@ -205,8 +205,8 @@ return [
         'features' => [
             ['fa-camera', 'Menu letto dalla foto', 'Carichi la foto o il PDF del menu: categorie, piatti, prezzi, opzioni e allergeni vengono letti in automatico. Tu controlli e pubblichi.'],
             ['fa-allergies', 'Allergeni e 5 lingue', 'I 14 allergeni di legge su ogni piatto e il menu in italiano, inglese, francese, tedesco e spagnolo.'],
-            ['fa-ban', 'Esauriti con un tocco', 'Un piatto finito resta nel menu barrato. Quelli che non fai più li spegni: spariscono ma restano salvati.'],
-            ['fa-qrcode', 'Il QR non cambia mai', 'Ogni modifica è subito online e il QR code sui tavoli resta sempre lo stesso. Fogli A4 con i QR e menu in PDF pronti da stampare.'],
+            ['fa-qrcode', 'Il QR non cambia mai', 'Cambi un prezzo o segni un piatto esaurito con un tocco: è subito online e il QR sui tavoli resta lo stesso. Fogli A4 con i QR e menu in PDF pronti da stampare.'],
+            ['fa-search', 'Il tuo menu anche su Google', 'Chi cerca il tuo locale può trovare il tuo menu, con piatti e prezzi. È gratis e lo spegni quando vuoi.'],
             ['fa-shopping-bag', 'Ordini senza commissioni', 'Asporto, domicilio e ordini dal tavolo con pagamento online: moduli a canone fisso, niente percentuali sugli ordini.'],
             ['fa-mobile-alt', 'La tua app e la carta fedeltà', 'I clienti aggiungono il tuo locale al telefono, ricevono le tue offerte e raccolgono i timbri della carta fedeltà, gratis.'],
         ],
@@ -218,6 +218,7 @@ return [
             ['Posso cambiare il menu quando voglio?', 'Sì: cambi piatti e prezzi dal pannello, anche dal telefono, e il menu si aggiorna subito. Il QR code resta lo stesso, non devi ristampare nulla.'],
             ['Posso indicare gli allergeni?', 'Sì: per ogni piatto scegli tra i 14 allergeni previsti dalla normativa europea. Compaiono nel menu sul telefono e nel PDF da stampare.'],
             ['I clienti devono scaricare un\'app?', 'No, il menu si apre direttamente nel browser del telefono dopo aver scansionato il QR code.'],
+            ['Il mio menu si trova anche su Google?', 'Può comparire, gratis: quando il menu è pubblicato e completo di prezzi lo segnaliamo a Google con nome del locale, indirizzo e piatti. Se e quando mostrarlo lo decide Google, di solito in qualche giorno o settimana. Se preferisci di no, lo spegni dal pannello.'],
             ['Posso vedere un esempio?', 'Sì, nella pagina della demo trovi il link a un menu di esempio e puoi provare il pannello.'],
         ],
     ],
